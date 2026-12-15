@@ -1,4 +1,4 @@
-﻿"""Render exact Canvas frames through a loopback-only browser surface."""
+"""Render exact Canvas frames through a loopback-only browser surface."""
 import argparse
 from http.server import HTTPServer, BaseHTTPRequestHandler
 from pathlib import Path
@@ -38,7 +38,7 @@ class Export(BaseHTTPRequestHandler):
             template=(ROOT/'index.html').read_text('utf-8-sig')
             data=(PAGE+template[template.index('<main>'):template.index('</html>')].replace('src="output/Snow.mp4"','')+JOB).encode()
             mime='text/html'
-        elif self.path in ['/snow.js','/motion.js']:
+        elif self.path in ['/snow.js','/motion.js','/effects.js']:
             data=(ROOT/self.path[1:]).read_bytes()
             mime='text/javascript'
         else:
