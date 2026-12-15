@@ -1,0 +1,22 @@
+﻿<!doctype html>
+<html lang="zh-CN"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>雪岸渔场 · AI SNOW 005</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#081223;color:#e0edff;font:14px system-ui;display:grid;place-items:center;min-height:100dvh}
+main{width:min(100vw,calc((100dvh - 106px)*.5625));min-width:210px}
+canvas,video{width:100%;display:block;aspect-ratio:9/16;box-shadow:0 14px 60px #0006;background:#aec3df}
+nav{display:flex;align-items:center;justify-content:space-between;gap:4px}
+input{width:100%;accent-color:#65dfed;margin:14px 0 7px}
+button,select{background:#182942;color:inherit;border:1px solid #324663;border-radius:8px;padding:7px 8px;cursor:pointer;font:inherit}
+button:hover{background:#234566}output{font:12px monospace} [hidden]{display:none}
+</style>
+<main>
+<canvas width="720" height="1280" aria-label="雪岸渔场动画"></canvas>
+<video hidden playsinline preload="metadata" src="output/Snow.mp4"></video>
+<input type="range" min="0" max="1767" step="1" value="0" aria-label="帧">
+<nav><button id="toggle">暂停</button><output></output><select aria-label="章节" id="part">
+<option value="0">捕鱼</option><option value="268">烤鱼</option><option value="439">出餐</option><option value="566">扩建</option><option value="852">雇工</option><option value="985">补货</option><option value="1170">升级</option><option value="1420">传送带</option><option value="1530">开门</option><option value="1671">片尾</option></select><button id="mode" hidden>合成版</button></nav>
+</main>
+<script src="motion.js"></script><script src="snow.js"></script>
+</html>

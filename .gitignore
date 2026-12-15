@@ -1,0 +1,12 @@
+.*
+!.gitignore
+*.zip
+*.mp4
+*.pyc
+__pycache__/
+get-pip.py
+work/
+output/
+preview/
+*.bundle
+*.log
